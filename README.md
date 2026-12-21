@@ -4,5 +4,5 @@ Welcome to my GitHub Pages site! This site hosts my personal documentation, cybe
 
 More updates coming soon!  
 
-🌐 **Live Site:** [arhodges20.github.io](https://arhodges20.github.io)  
+🌐 **Live Site:** [aydanhodges.com](https://aydanhodges.com)  
 
